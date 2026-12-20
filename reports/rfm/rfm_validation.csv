@@ -1,0 +1,13 @@
+metric,actual,expected,status
+High Value One-Time,35206,35206,PASS
+Inactive One-Time,22559,22559,PASS
+Recent Customers,21662,21662,PASS
+Other Customers,11130,11130,PASS
+Champions,931,931,PASS
+At Risk Repeat Customers,992,992,PASS
+Loyal Customers,878,878,PASS
+Total customers,93358,93358,PASS
+Total delivered orders,96478,96478,PASS
+Repeat customers,2801,2801,PASS
+Total merchandise sales (cents),1322149811,1322149811,PASS
+Customers generating 80% of sales,42009,42009,PASS

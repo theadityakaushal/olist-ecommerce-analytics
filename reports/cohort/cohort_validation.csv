@@ -1,0 +1,11 @@
+metric,status
+Total monthly cohorts,PASS
+Total observable cohort-month cells,PASS
+Python and SQL cohort-month keys,PASS
+Python and SQL cohort sizes,PASS
+Python and SQL active customer counts,PASS
+Python and SQL retention percentages,PASS
+Month 0 retention is 100 percent,PASS
+All retention percentages are valid,PASS
+January 2017 cohort size,PASS
+January 2017 Month 1 active customers,PASS

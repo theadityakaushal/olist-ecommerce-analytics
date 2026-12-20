@@ -1,0 +1,9 @@
+metric,actual,expected,status
+Total orders,99441.0,99441.0,PASS
+Delivered orders,96478.0,96478.0,PASS
+Unique customers,96096.0,96096.0,PASS
+Merchandise sales,13221498.11,13221498.11,PASS
+Average order value,137.04,137.04,PASS
+Average review score,4.09,4.09,PASS
+On-time delivery rate,93.23,93.23,PASS
+Repeat customer rate,3.0,3.0,PASS

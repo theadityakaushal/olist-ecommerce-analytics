@@ -1,0 +1,15 @@
+metric,actual,expected,status
+Total orders,99441.0,99441.0,PASS
+Delivered orders,96478.0,96478.0,PASS
+Canceled orders,625.0,625.0,PASS
+Unique customers,96096.0,96096.0,PASS
+Total merchandise sales,13221498.11,13221498.11,PASS
+Category merchandise sales,13221498.11,13221498.11,PASS
+Purchasing customers,93358.0,93358.0,PASS
+Repeat customers,2801.0,2801.0,PASS
+On-time delivery rate,93.23,93.23,PASS
+Average review score,4.09,4.09,PASS
+Total reviews,99224.0,99224.0,PASS
+RFM customer count,93358.0,93358.0,PASS
+RFM merchandise sales,13221498.11,13221498.11,PASS
+Cohort-month records,190.0,190.0,PASS

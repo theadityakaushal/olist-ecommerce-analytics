@@ -1,0 +1,8 @@
+customer_segment,total_customers,average_recency,average_frequency,average_spending,total_sales,customer_percentage,sales_percentage
+High Value One-Time,35206,236.14,1.00,267.44,9415481.05,37.71,71.21
+Inactive One-Time,22559,395.70,1.00,55.76,1257986.93,24.16,9.51
+Recent Customers,21662,90.12,1.00,55.52,1202693.89,23.20,9.10
+Other Customers,11130,220.41,1.00,55.43,616927.49,11.92,4.67
+Champions,931,89.27,2.19,327.74,305122.29,1.00,2.31
+At Risk Repeat Customers,992,382.37,2.08,249.05,247056.66,1.06,1.87
+Loyal Customers,878,177.75,2.07,200.72,176229.80,0.94,1.33
