@@ -1,0 +1,52 @@
+# Python virtual environments
+.venv/
+.venv-1/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+config.ini
+secrets.json
+
+# Raw and processed datasets
+/data/
+
+# Tableau data and extracts
+/dashboards/tableau_data/
+*.hyper
+*.twb
+*.twbx
+
+# macOS system files
+.DS_Store
+._*
+
+# VS Code settings
+.vscode/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp
+~$*
+
+# Database backup files
+*.dump
+*.backup
+
+# Compressed datasets
+*.zip
+# Customer-level analytical data
+reports/rfm/rfm_customer_metrics.csv
