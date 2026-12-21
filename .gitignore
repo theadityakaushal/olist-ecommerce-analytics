@@ -1,52 +1,46 @@
-# Python virtual environments
+cat >> .gitignore <<'EOF'
+
+# Tableau recovery files
+*.twbr
+
+# Temporary Excel and Office files
+.~*
+~$*
+
+# Customer-level analytical data
+reports/cohort/cohort_customer_matrix.csv
+reports/rfm/rfm_customer_metrics.csv
+
+# Local Excel analysis workbook pending review
+reports/ecommerce_excel_analysis.xlsx
+# macOS metadata
+.DS_Store
+
+# Python environments
 .venv/
 .venv-1/
 venv/
-env/
-
-# Python cache
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
+.ipynb_checkpoints/
 
-# Environment variables and credentials
+# Environment secrets
 .env
 .env.*
 !.env.example
-credentials.json
-config.ini
-secrets.json
 
 # Raw and processed datasets
 /data/
 
-# Tableau data and extracts
-/dashboards/tableau_data/
-*.hyper
+# Tableau files
 *.twb
 *.twbx
+*.hyper
+*.twbr
+*.twb Files/
+/dashboards/tableau_data/
 
-# macOS system files
+# macOS and temporary files
 .DS_Store
-._*
-
-# VS Code settings
-.vscode/
-
-# Jupyter temporary files
-.ipynb_checkpoints/
-
-# Temporary files
-*.log
-*.tmp
+.~*
 ~$*
-
-# Database backup files
-*.dump
-*.backup
-
-# Compressed datasets
-*.zip
-# Customer-level analytical data
-reports/rfm/rfm_customer_metrics.csv
